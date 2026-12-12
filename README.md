@@ -134,4 +134,4 @@ You'll see your custom prompt appear. From here, you can start typing commands l
 
 Feel free to reach out for any questions or suggestions!
 
-Thanks for reading — and welcome to our shell! 🐚
+Thanks for reading — and welcome to our shell!! 🐚
